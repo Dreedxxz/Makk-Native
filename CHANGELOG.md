@@ -1,5 +1,14 @@
 # Changelog
 
+## v42 (0.2.2.35)
+- Home no longer lifts or shrinks when the system bars are revealed: the window is pinned to the physical display (layout-in-screen, no-limits, decor-fits off, cutout always), soft-input is adjustNothing, page insets ignore bar visibility, and the stage is sized to the maximum display bounds
+- Home left margin is clearly more inward (58dp) so Games, game icons and title are fully visible; right side unchanged
+- PS5 Console home is permanent; the Home view setting is removed
+- Clean swipe transition: old animators cancelled, title/facts swap at alpha 0, only the selected icon label shows — no ghost or double text
+- PS5-style icon row: icons left of the selection slide and fade out as selection moves; the selected icon stays enlarged
+- Ultra HD transparent game logo art auto-downloads on Wi-Fi and replaces the text title (cached, fast swap, text fallback offline)
+- Top-right search and settings gear are PS5-style minimalist white line icons
+
 ## v41 (0.2.2.34)
 - Home left side adjusted a bit more inward (Games label, game icons, title and Play/Details at a 34dp left margin); the right side keeps the v40 margin
 - Removed the white light-sweep streak on the left side of Home (Ken Burns background motion stays)
