@@ -1,5 +1,9 @@
 # Changelog
 
+## v39 (0.2.2.32)
+- Home left edge truly fixed: the dark shade/gradient/vignette over the hero art is removed, cutout insets no longer push content from the edge, and Games, game icons, title and Play/Details sit at a minimal 8dp true-edge margin with hero art overscanned past every edge — no dark strip or cutoff in either landscape direction
+- Animated Makk M logo is logo-only everywhere (no circle or background ring), now sparkly with twinkling sparkles and small game-controller glyphs around it
+
 ## v38 (0.2.2.31)
 - The 'Not ready for this game' popup is removed entirely: launch proceeds on the Try anyway path by default (Android 12 / Vulkan 1.1 included); the readiness report remains in Settings > Readiness check
 - Home title, facts and Play / ... / Details sit lower and slightly smaller, covering less of the hero art
