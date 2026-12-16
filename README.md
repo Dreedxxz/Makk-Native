@@ -1,8 +1,22 @@
-![Makk Native](images/banner.svg)
+<p align="center">
+  <img src="images/banner.svg" alt="Makk Native banner" width="100%">
+</p>
 
-# Makk Native
+<h1 align="center">Makk Native</h1>
 
-A console-style edition of Peanuts Native, tuned for the Black Shark 4S.
+<p align="center">
+  A console-style edition of Peanuts Native, tuned for the Black Shark 4S.
+</p>
+
+<p align="center">
+  <img alt="release v33%20(0.2.2.26)" src="https://img.shields.io/badge/release-v33%20(0.2.2.26)-e6192d">
+  <img alt="license" src="https://img.shields.io/badge/license-GPL--3.0--or--later-blue">
+  <img alt="platform" src="https://img.shields.io/badge/platform-Android-green">
+</p>
+
+<p align="center">
+  <a href="#screenshots">Screenshots</a> | <a href="#features">Features</a> | <a href="#requirements">Requirements</a> | <a href="#download">Download</a> | <a href="#install">Install</a> | <a href="#changelog">Changelog</a> | <a href="#credits">Credits</a>
+</p>
 
 ## Screenshots
 
