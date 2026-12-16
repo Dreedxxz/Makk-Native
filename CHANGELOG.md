@@ -1,5 +1,12 @@
 # Changelog
 
+## v36 (0.2.2.29)
+- Startup voice pronunciation fixed: "Makk" is now said with a short a (mak), not "Mark" (all editions)
+- Battery icon on Home is smaller, matching the Wi-Fi/clock scale
+- Profile avatar on Home is slightly bigger
+- Home layout no longer lifts/shifts when system navigation buttons are revealed by swipe: stable immersive insets, bars overlay transiently
+- Liquid Glass Ultra is now near-transparent white glass everywhere (Pill/Table HUD, Home cards, Settings surfaces): background visible through, soft specular edge, dark readable text/icons
+
 ## v35 (0.2.2.28)
 - HUD fix: Pill no longer stretched/warped, Classic no longer a squeezed oval with clipped text (small corners, inner padding, radius capped to the block)
 - Liquid Glass Ultra is Pill and Table only; Classic gains Classic Gold / Neon / Nothing / Dashboard styles (visual only)
