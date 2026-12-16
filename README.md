@@ -27,7 +27,7 @@ A console-style edition of Peanuts Native, tuned for the Black Shark 4S.
 - 9 HUD styles including Nothing Dot, with original FPS and frame-generation FPS
 - 12 on-screen controller styles (shape-based, not just recolors)
 - Console startup animation with sound, and low-latency UI sounds
-- Per-game benchmark: estimated FPS range, recommended cap, resolution, driver, and heat risk before you play
+- Per-game benchmark: real measured FPS from your gameplay on this device (average, 1% low, peak), estimates capped at each game's native frame pacing (Jump Force 30 FPS native, frame generation shown separately)
 - Makk Benchmark with CPU, memory, and a 15-second FPS render test
 - Fast game build and fast shader preparation
 - Snapdragon max performance settings: chip-tier preset (Auto detects SD870/Adreno 650), Adreno texture compression, 1 GB shader cache, thermal guard, GPU clock floor (KGSL), async pipelines, fast shader preparation, classic render passes off — all ON by default

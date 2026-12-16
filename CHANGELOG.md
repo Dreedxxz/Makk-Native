@@ -3,6 +3,7 @@
 ## v33 (0.2.2.26)
 - Snapdragon max performance settings (Settings > Graphics), mirroring the Mali edition's MediaTek settings: chip-tier preset with Auto detect, Adreno texture compression, 1 GB shader cache, thermal guard, GPU clock floor (KGSL), async pipelines, fast shader preparation, classic render passes off
 - Preset applies Handheld 720p, 0.75x resolution scale, SGSR 1, and fast cores on the Black Shark 4S; existing per-game settings are kept on update
+- Benchmark fixed: true measured in-game FPS (average, 1% low, peak, temp, driver/settings) recorded while playing; estimates capped at native frame pacing (Jump Force 30 FPS, FG shown as 30→60), no more inflated numbers
 
 ## v32 (0.2.2.25)
 - Bundled cute startup voice saying the edition name after the intro sound
