@@ -1,5 +1,14 @@
 # Changelog
 
+## v38 (0.2.2.31)
+- The 'Not ready for this game' popup is removed entirely: launch proceeds on the Try anyway path by default (Android 12 / Vulkan 1.1 included); the readiness report remains in Settings > Readiness check
+- Home title, facts and Play / ... / Details sit lower and slightly smaller, covering less of the hero art
+- Home bottom Library pill/cards removed; Library status and Home filter (All / Ready / Build needed / Not supported yet, with counts) now live in Settings > Library
+- No black cutout bar: every activity (Home and Settings included) lays out edge-to-edge into the display cutout in both landscape directions, with transparent system bars overlaying the content
+- All peanut logos in the app UI are replaced with the animated Makk edition logo (pulse/scale, shine sweep, edition accent): game launch/start screen, Preparing shaders, setup, About, settings/profile badges and icons. Peanuts Native GPL credits remain as text
+- Home background art animation is stronger and smooth: deeper Ken Burns zoom/pan and a brighter light sweep, still full-bleed with no lag
+- Home left edge fixed: hero art bleeds past the physical left edge with overscan (no seam or cutoff), and the Games label, game icons, title, Play/Details buttons and Library cards sit at a near-edge margin, fully visible in both landscape directions; the gesture/navigation bar still overlays without shifting the layout
+
 ## v37 (0.2.2.30)
 - Snapdragon presets are now genuinely tiered by chip: 8 Elite / 8 Gen 3 gets Docked 1080p, 1x resolution scale, Native upscaler, 60 fps cap and a 2 GB shader cache; 8 Gen 2 / 8+ Gen 1 gets Docked 1080p at 0.75x with SGSR 1 and 60 fps; Snapdragon 865 / 870 / 888 (Black Shark 4S) sits between mid and flagship with Handheld 720p, 0.75x, SGSR 1, 60 fps cap (heavy games keep their recommended 30 fps) and a 1 GB cache; Snapdragon 7 series and older gets Handheld 720p, 0.5x, SGSR 1, 30 fps cap, 512 MB cache and RAM saver
 - The preset picker and settings row now show exactly what each tier applies; existing per-game settings are kept, and the thermal guard stays on
