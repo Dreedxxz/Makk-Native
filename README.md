@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img alt="release v33%20(0.2.2.26)" src="https://img.shields.io/badge/release-v33%20(0.2.2.26)-e6192d">
+  <img alt="release v34%20(0.2.2.27)" src="https://img.shields.io/badge/release-v34%20(0.2.2.27)-e6192d">
   <img alt="license" src="https://img.shields.io/badge/license-GPL--3.0--or--later-blue">
   <img alt="platform" src="https://img.shields.io/badge/platform-Android-green">
 </p>
@@ -34,7 +34,7 @@
 
 ## Features
 
-- PS5-style console home: squircle game icons, animated HD background art, Play / Details / Benchmark buttons, live clock, profile avatar, Wi-Fi / mobile data indicator
+- PS5-style console home: squircle game icons, animated HD background art, Play / Details buttons, live clock, profile avatar, Wi-Fi / mobile data indicator
 - Auto HD background and game details (description and story) fetched by title name and cached for offline use
 - 11 console themes: 5 Liquid Glass, Liquid Glass Ultra, and 5 Gaming themes
 - Nothing Dot default font with a whole-app font picker (Apple-style, Samsung-style, Orbitron, Rajdhani, Exo 2, Chakra Petch, Space Grotesk)
@@ -43,7 +43,8 @@
 - Console startup animation with sound, and low-latency UI sounds
 - Per-game benchmark: real measured FPS from your gameplay on this device (average, 1% low, peak), estimates capped at each game's native frame pacing (Jump Force 30 FPS native, frame generation shown separately)
 - Makk Benchmark with CPU, memory, and a 15-second FPS render test
-- Fast game build and fast shader preparation
+- Fast game build and fast shader preparation (duplicate parts skipped, fast-core threads, shaders/sec + ETA)
+- Controller themes in the in-game Controls panel, grouped HUD picker with Liquid Glass Ultra HUD
 - Snapdragon max performance settings: chip-tier preset (Auto detects SD870/Adreno 650), Adreno texture compression, 1 GB shader cache, thermal guard, GPU clock floor (KGSL), async pipelines, fast shader preparation, classic render passes off — all ON by default
 - 200-game catalog, including Jump Force, World War Z (experimental), and Tomb Raider: Definitive Edition
 - Lossless Scaling frame generation support (bring your own Lossless.dll)

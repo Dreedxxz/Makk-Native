@@ -1,5 +1,15 @@
 # Changelog
 
+## v34 (0.2.2.27)
+- Faster shader preparation: duplicate shader parts compiled once and skipped, preparing threads on the fast cores, wider startup pipeline slots, fewer cache-copy stalls, shaders/sec + time left on the Preparing shaders screen (first preparation per driver still needed once; progress resumes)
+- Controller themes in the in-game Controls panel: compact expandable chip grid, applied live, kept for all games
+- HD background: wide high-resolution art only, Pokemon Legends: Z-A 1920px key art, new art cache, auto-fetch on Wi-Fi/unmetered, cover only offline
+- Home: no strip/shift after Back; smooth Bluetooth controller navigation (GameSir Nova Lite tuned), single selection ring, no ghost frames
+- Compact Library button at the bottom expands to Ready / Build needed / Not supported yet; no Benchmark button on Home (FPS text stays, per-game Benchmark on the game page)
+- Both landscape directions (sensor landscape), never portrait
+- HUD redesign (visual only): Pill/Classic in the Table design language, Liquid Glass Ultra HUD, grouped picker (Pill / Table / Classic families)
+- Clearer cute startup voice
+
 ## v33 (0.2.2.26)
 - Snapdragon max performance settings (Settings > Graphics), mirroring the Mali edition's MediaTek settings: chip-tier preset with Auto detect, Adreno texture compression, 1 GB shader cache, thermal guard, GPU clock floor (KGSL), async pipelines, fast shader preparation, classic render passes off
 - Preset applies Handheld 720p, 0.75x resolution scale, SGSR 1, and fast cores on the Black Shark 4S; existing per-game settings are kept on update
