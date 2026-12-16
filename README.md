@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <a href="#screenshots">Screenshots</a> | <a href="#features">Features</a> | <a href="#requirements">Requirements</a> | <a href="#download">Download</a> | <a href="#install">Install</a> | <a href="#changelog">Changelog</a> | <a href="#credits">Credits</a>
+  <a href="#screenshots">Screenshots</a> | <a href="#features">Features</a> | <a href="#performance-optimizations">Performance</a> | <a href="#requirements">Requirements</a> | <a href="#download">Download</a> | <a href="#install">Install</a> | <a href="#changelog">Changelog</a> | <a href="#credits">Credits</a>
 </p>
 
 ## Screenshots
@@ -47,6 +47,29 @@
 - Snapdragon max performance settings: chip-tier preset (Auto detects SD870/Adreno 650), Adreno texture compression, 1 GB shader cache, thermal guard, GPU clock floor (KGSL), async pipelines, fast shader preparation, classic render passes off — all ON by default
 - 200-game catalog, including Jump Force, World War Z (experimental), and Tomb Raider: Definitive Edition
 - Lossless Scaling frame generation support (bring your own Lossless.dll)
+
+## Performance optimizations
+
+Makk Native is not an emulator: each game's ARM64 code is rewritten to run natively on the phone CPU, its graphics are replayed on Vulkan, and its shaders are translated and prepared on the device. On top of that, this Black Shark 4S edition adds:
+
+- **Snapdragon max-performance preset** — chip-tier detection (Auto detects the SD870 / Adreno 650 tier) applying Handheld 720p, resolution scale by tier (0.75x on the BS4S), SGSR 1 upscaling, and fast cores ON
+- **Adreno texture compression** — reduces texture bandwidth on the Adreno 650
+- **1 GB shader cache** — fewer shader recompiles and less stutter after the first run
+- **Thermal guard** — holds a steady frame rate while the phone is hot instead of oscillating
+- **GPU clock floor (KGSL)** — keeps GPU clocks up for max performance; a cooler helps, as this can add heat
+- **Async pipelines (PSO)** — asynchronous pipeline compilation to reduce shader-compile stutter
+- **Fast shader preparation** — wider startup shader compilation so opening minutes run smoother
+- **Classic render passes OFF** — dynamic rendering path for Turnip drivers
+- **Turnip driver support** — Dreedxxz Ultra Performance recommended for heavy games; other Turnip builds can be installed in Settings
+- **Per-game stable defaults** — heavy games (Hogwarts Legacy, Witcher 3, Jump Force, NBA 2K26, FC 27) default to a stable 30 FPS with SGSR 1 and async pipelines; Jump Force runs at its native 30 FPS pacing
+- **RAM saver behavior** — off on the 12 GB BS4S so games get full memory headroom
+- **Android 12 Vulkan path** — compatibility layer so games launch on the BS4S's Android 12 Vulkan loader
+- **Native code tuning** — ARMv8.2 + LSE, Cortex-A77 tune for the Snapdragon 870
+- **Measured-FPS benchmark** — real FPS measured from your gameplay on this device (average, 1% low, peak), with estimates capped at each game's native frame pacing; frame generation is shown separately (for example 30→60 FG), never as native FPS
+- **Frame generation support** — Lossless Scaling frame generation with your own `Lossless.dll` (not bundled)
+- **Smooth browsing** — console home with cached HD background art, low-latency UI sounds, and lightweight HUD overlays that cost nothing when off
+
+Performance depends on the game, device, driver, and heat. No FPS or temperature is guaranteed. World War Z support is experimental. Your own game dumps, updates, keys, and firmware are required; none are included.
 
 ## Requirements
 
