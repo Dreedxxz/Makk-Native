@@ -1,5 +1,17 @@
 # Changelog
 
+## v37 (0.2.2.30)
+- Snapdragon presets are now genuinely tiered by chip: 8 Elite / 8 Gen 3 gets Docked 1080p, 1x resolution scale, Native upscaler, 60 fps cap and a 2 GB shader cache; 8 Gen 2 / 8+ Gen 1 gets Docked 1080p at 0.75x with SGSR 1 and 60 fps; Snapdragon 865 / 870 / 888 (Black Shark 4S) sits between mid and flagship with Handheld 720p, 0.75x, SGSR 1, 60 fps cap (heavy games keep their recommended 30 fps) and a 1 GB cache; Snapdragon 7 series and older gets Handheld 720p, 0.5x, SGSR 1, 30 fps cap, 512 MB cache and RAM saver
+- The preset picker and settings row now show exactly what each tier applies; existing per-game settings are kept, and the thermal guard stays on
+- Background art quality detection: low-res or blurry home art (dimensions, upscale factor, sharpness) is detected and an ultra HD replacement is fetched automatically on Wi-Fi and swapped in fast; Pokemon Legends: Arceus key art mapping added
+- Controls panel: Edit layout and Controller theme buttons are smaller with a clear gap between them
+- Liquid Glass Ultra Pill/Table HUD text stays readable over dark games (stronger glass tint), and the HUD no longer ghosts behind the Controls panel
+- HUD contrast fixed for every style (Neon, Pill, Table, Classic variants, Minimal): values stay readable on bright and dark games, no dark-on-dark or light-on-light
+- Home bottom cards work: tapping Ready / Build needed / Not supported yet filters Home to those games (tap again for All), with a separate small minimize button to fold the cards
+- Hero background art is full-bleed edge to edge: the left shade barrier is gone and the background zoom/pan is gentler, so art is no longer cut at the left edge
+- Home no longer shows a bottom strip or shifts when the gesture/navigation bar is swiped in: the stage is sized to the full display and the bar overlays transiently
+- Game icon row aligns with the Games/title margin with no left cutoff; Settings sidebar items are slightly smaller with clear gaps between them
+
 ## v36 (0.2.2.29)
 - Startup voice pronunciation fixed: "Makk" is now said with a short a (mak), not "Mark" (all editions)
 - Battery icon on Home is smaller, matching the Wi-Fi/clock scale
