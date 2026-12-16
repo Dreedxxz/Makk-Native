@@ -1,0 +1,109 @@
+# Changelog
+
+## v32 (0.2.2.25)
+- Bundled cute startup voice saying the edition name after the intro sound
+- Wi-Fi / mobile data icon fixed, plain white minimalist style
+- Benchmark button on the home screen beside Play and Details
+- New Liquid Glass Ultra theme, whole app
+
+## v31 (0.2.2.24)
+- About page cleaned of external buttons and upstream references
+- Home always immersive full screen, no status bar or left cut
+- Wi-Fi / data indicator, bigger search and settings icons
+- Changeable profile picture, smoother browsing
+
+## v30 (0.2.2.23)
+- Per-game benchmark with estimated FPS, recommended settings, heat risk
+
+## v29 (0.2.2.22)
+- Startup shortened to 5.5 seconds, instant UI sounds (low-latency SoundPool)
+
+## v28 (0.2.2.21)
+- App font row fixed in Settings, 8-second startup with sound and motion
+
+## v27 (0.2.2.20)
+- Audible UI sounds, Nothing Dot default font
+- HUD shows original FPS and frame-generation FPS
+
+## v26 (0.2.2.19)
+- 5-second startup, console UI sounds, bigger icons, profile avatar
+
+## v25 (0.2.2.18)
+- Forced landscape, 10 PS5 console themes only (5 Liquid Glass, 5 Gaming)
+- Left-cut root fix
+
+## v24 (0.2.2.17)
+- Clean slower PS5 swipe transition, Details button and sheet
+
+## v23 (0.2.2.16)
+- Bigger squircle icons, smooth swipe, game details beside Play
+
+## v22 (0.2.2.15)
+- Landscape-only immersive home, swipe and Bluetooth controller navigation
+
+## v21 (0.2.2.14)
+- Full-screen home, squircle icons, startup animation fix
+
+## v20 (0.2.2.13)
+- PS5 integrated as system home, Auto HD background from the internet
+
+## v19 (0.2.2.12)
+- PS5 home rework: Games tab, icon row, hero art, Play pill, live clock, console startup
+
+## v18 (0.2.2.11)
+- PS5 theme auto-applies Console home, stronger Nothing Glass panel
+
+## v17 (0.2.2.10)
+- Nothing Glass fusion panel, PS5 home, animated background, gaming startup
+- World War Z numeric IPv4 offline fix
+
+## v16 (0.2.2.9)
+- Settings design fix, clearer Liquid Glass, World War Z Fully offline
+- Organized HUD picker, app font picker, 9 controller styles
+- Newly added games group, 7 new themes, gaming icon, Witcher 3 BS4S optimization
+
+## v15 (0.2.2.8)
+- World War Z lobby freeze memory fix attempt
+
+## v14 (0.2.2.7)
+- HUD redesign with gradient graph, metric icons, Nothing Dot HUD
+
+## v13 (0.2.2.6)
+- World War Z capture-boot fix, title screen reached
+
+## v12 (0.2.2.5)
+- HUD / version-label fix, World War Z occlusion option
+
+## v11 (0.2.2.4)
+- World War Z shader-stage build error fix
+
+## v10 (0.2.2.3)
+- Aurora Neon icon, library views, settings designs
+
+## v9 (0.2.2.2)
+- Jump Force black-screen fix on Android 12 (Vulkan 1.1 path)
+
+## v8 (0.2.2.1)
+- Rebased on Peanuts Native 0.2.2.1, Jump Force crash fix attempt
+
+## v7 (0.2.1.7)
+- Fast game build, transparent Liquid Glass controller
+
+## v6 (0.2.1.6)
+- HUD styles and controller designs
+
+## v5 (0.2.1.5)
+- Liquid Glass redesign with Aurora and Sunset variants
+
+## v4 (0.2.1.4)
+- Fast shader preparation, home-screen shortcuts, 200-game catalog
+
+## v3 (0.2.1.3)
+- World War Z bring-up (experimental), Tomb Raider: Definitive Edition
+- Red Dead Redemption and Pokemon defaults, frame generation verified
+
+## v2 (0.2.1.2)
+- Jump Force support added
+
+## v1 (0.2.1)
+- First release: Makk Native branding, themes, benchmark, NBA 2K26 / FC / Hogwarts defaults, SD870 tuning
