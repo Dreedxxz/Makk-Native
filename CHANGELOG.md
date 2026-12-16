@@ -1,5 +1,15 @@
 # Changelog
 
+## v41 (0.2.2.34)
+- Home left side adjusted a bit more inward (Games label, game icons, title and Play/Details at a 34dp left margin); the right side keeps the v40 margin
+- Removed the white light-sweep streak on the left side of Home (Ken Burns background motion stays)
+- Home no longer lifts or shifts on a gesture-home swipe: constant padding and no refit while the transient system bars show
+
+## v40 (0.2.2.33)
+- Home margins balanced: the Games label, game icons, title and Play/Details sit slightly inward from the left edge, and the clock, profile and battery sit slightly inward from the right edge — a comfortable 22dp safe margin on both sides in either landscape direction, with hero art still full-bleed
+- The animated M logo on the launch and Preparing shaders screens has no circle card or ring stroke at all, and its game-controller sparkles visibly move, pop and twinkle continuously
+- Three new black Liquid Glass Ultra themes, whole app: Obsidian (silver specular on deep black), Midnight Neon (cyan/magenta neon on midnight black) and Carbon Gold (warm gold specular on carbon black) — near-transparent black glass with white readable text
+
 ## v39 (0.2.2.32)
 - Home left edge truly fixed: the dark shade/gradient/vignette over the hero art is removed, cutout insets no longer push content from the edge, and Games, game icons, title and Play/Details sit at a minimal 8dp true-edge margin with hero art overscanned past every edge — no dark strip or cutoff in either landscape direction
 - Animated Makk M logo is logo-only everywhere (no circle or background ring), now sparkly with twinkling sparkles and small game-controller glyphs around it
