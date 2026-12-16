@@ -79,6 +79,10 @@ Performance depends on the game, device, driver, and heat. No FPS or temperature
 - Turnip drivers supported; Dreedxxz Ultra Performance recommended for heavy games
 - Heavy games default to a stable 30 FPS with SGSR 1 and async pipelines; Witcher 3 and Hogwarts Legacy have BS4S-specific defaults
 
+## Games
+
+See [GAMES.md](GAMES.md) for the full list of all 200 games in the catalog, with title IDs, target update versions, and status notes (World War Z is experimental).
+
 ## Download
 
 Get the latest APK from the [Releases](../../releases) page.
