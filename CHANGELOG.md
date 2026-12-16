@@ -1,5 +1,15 @@
 # Changelog
 
+## v35 (0.2.2.28)
+- HUD fix: Pill no longer stretched/warped, Classic no longer a squeezed oval with clipped text (small corners, inner padding, radius capped to the block)
+- Liquid Glass Ultra is Pill and Table only; Classic gains Classic Gold / Neon / Nothing / Dashboard styles (visual only)
+- HUD style picker rebuilt: clean Pill / Table / Classic groups, 2-per-row Liquid Glass chip grid, single-line labels, no overlap or overflow; on-screen controls dim behind the panel
+- HD background art replaces immediately on download finish or game added/selected on Wi-Fi (parallel fetch, prefetch, stale art invalidated, no restart)
+- Battery icon on Home beside Wi-Fi/profile/clock: white minimalist, percent, theme-accent fill, red when low, charging bolt/pulse
+- Table HUD smaller/compact by default, less screen obstruction, Size setting kept
+- Quick/app settings buttons slightly smaller with spacing gaps, no touching/overlap
+- New startup voice: original cute anime-inspired cheerful girl voice (synthesized, not a character clone), clear edition name
+
 ## v34 (0.2.2.27)
 - Faster shader preparation: duplicate shader parts compiled once and skipped, preparing threads on the fast cores, wider startup pipeline slots, fewer cache-copy stalls, shaders/sec + time left on the Preparing shaders screen (first preparation per driver still needed once; progress resumes)
 - Controller themes in the in-game Controls panel: compact expandable chip grid, applied live, kept for all games
