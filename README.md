@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img alt="release v42%20(0.2.2.35)" src="https://img.shields.io/badge/release-v42%20(0.2.2.35)-e6192d">
+  <img alt="release v43%20(0.2.2.36)" src="https://img.shields.io/badge/release-v43%20(0.2.2.36)-e6192d">
   <img alt="license" src="https://img.shields.io/badge/license-GPL--3.0--or--later-blue">
   <img alt="platform" src="https://img.shields.io/badge/platform-Android-green">
 </p>

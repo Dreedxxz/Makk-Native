@@ -1,5 +1,12 @@
 # Changelog
 
+## v43 (0.2.2.36)
+- PS5 icon row: the selected game stays at its fixed anchor position and the row of icons slides under it (touch swipe, tap and controller), with previous icons shrinking and fading off the left edge — the selection no longer walks across a static row, even when all games fit on screen
+- Games label and icon position are unchanged from v42; the selected icon label is no longer clipped at the left
+- Game logo fixed: hard-bounded size in the bottom title area, so a huge logo can never overlap Games/icons at the top
+- Ultra HD transparent logos for all games, including Nintendo/Pokemon (Bulbagarden Archives logo files and name pattern, strict Steam match, Wikimedia Commons logo search for future titles), validated wide/high-res/transparent so wrong or key-art matches are rejected; Wi-Fi only, cached, text title fallback offline
+- Hero background art bleeds past every physical edge with larger overscan, so no highlight strip or seam shows at the left edge during the background animation
+
 ## v42 (0.2.2.35)
 - Home no longer lifts or shrinks when the system bars are revealed: the window is pinned to the physical display (layout-in-screen, no-limits, decor-fits off, cutout always), soft-input is adjustNothing, page insets ignore bar visibility, and the stage is sized to the maximum display bounds
 - Home left margin is clearly more inward (58dp) so Games, game icons and title are fully visible; right side unchanged
