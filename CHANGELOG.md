@@ -1,5 +1,20 @@
 # Changelog
 
+## v46 (0.2.2.39)
+- PS5 browsing row, exactly like the console: the selected game no longer starts at the very first/leftmost position — its anchor is inset two tiles, so browsing to the right leaves the previous one or two games visible on the left, only dimmed (progressive dim with a floor, slightly smaller), never disappearing or being cut off; the row still slides under the fixed selected game and the Games label position is unchanged
+- Battery percent fixed: at 100% the leading 1 was clipped and it showed 00%; the battery view is wider and the percent text can never draw off its left edge
+- Settings icon redesigned as a Philippine sun: filled center disc with eight tapered rays (long cardinal, shorter diagonal), white minimalist, upper right beside search
+- Includes the unpublished previous build: Red Dead Redemption mapped to the correct RDR1 Steam app (John Marston logo/hero/details, no "II"), logo cache refreshed, selected icon fully visible with its ring, ultra HD logo auto-download on Wi-Fi with text fallback offline
+
+## v45 (0.2.2.38)
+- Red Dead Redemption art fixed: it was mapped to the wrong Steam game (Red Dead Redemption 2), so the downloaded title logo, hero background and game details could show RDR2 instead of John Marston's RDR1; now mapped to the correct RDR1 Steam app
+- Logo cache refreshed (new cache version) so any wrong RDR2 logo cached by v44 is downloaded again correctly on Wi-Fi; cached RDR hero art/game info from v44 is cleaned up once and refetched, other games' cached art is untouched
+- Everything else from v44 is unchanged: selected icon fully visible at the fixed anchor, Games/icon position unchanged, ultra HD logo auto-download on Wi-Fi with text fallback offline
+
+## v44 (0.2.2.37)
+- Selected game icon is no longer cut on the left: the icon row clip window is wider than the enlarged selected tile, so the full tile and ring show at the fixed anchor; the Games label and icon position are unchanged
+- Title logo restored: the logo cache folder is now actually created and a cache write can never block showing a downloaded logo (Red Dead Redemption logo included); ultra HD logo auto-download on Wi-Fi, text fallback offline
+
 ## v43 (0.2.2.36)
 - PS5 icon row: the selected game stays at its fixed anchor position and the row of icons slides under it (touch swipe, tap and controller), with previous icons shrinking and fading off the left edge — the selection no longer walks across a static row, even when all games fit on screen
 - Games label and icon position are unchanged from v42; the selected icon label is no longer clipped at the left
